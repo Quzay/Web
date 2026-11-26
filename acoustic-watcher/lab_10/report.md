@@ -49,15 +49,15 @@ https://acoustic-watch-server.onrender.com/
 
 Скріншот відповіді маршруту `/api/sensors`:
 
-![GET /api/sensors](/lab_10/screenshots/sensors.png)
+![GET /api/sensors](screenshots/sensors.png)
 
 Скріншот відповіді маршруту `/api/sensors/:id`:
 
-![GET /api/sensors/:id](/lab_10/screenshots/id.png)
+![GET /api/sensors/:id](screenshots/id.png)
 
 Скріншот відповіді при відсутньому `id` (404):
 
-![404 Not Found](/lab_10/screenshots/not_found.png)
+![404 Not Found](screenshots/not_found.png)
 
 ## Висновок
 
